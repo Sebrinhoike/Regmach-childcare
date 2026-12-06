@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regmach Childcare Centre</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">🧸REGMACH</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#programmes">Programmes</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#staff">Our Staff</a>
+        <a href="#parents">Parent Info</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Book a Tour</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Ages 6 Months – 5 Years</span>
+        <h1>Where Little Minds Grow, Play &amp; Shine</h1>
+        <p>
+          A safe, nurturing early-learning centre designed to spark curiosity,
+          build confidence, and support every child's unique journey.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Schedule a Visit</a>
+          <a href="#programmes" class="btn btn-outline">Explore Programmes</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Daily Centre Hours</h3>
+        <ul>
+          <li><strong>Mon – Fri:</strong> 7:00 AM – 6:00 PM</li>
+          <li><strong>Sat – Sun:</strong> Closed</li>
+          <li><strong>Meals:</strong> Fresh Nutritious Meals Included</li>
+          <li><strong>Ratio:</strong> Small Group Care</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programmes Section -->
+  <section id="programmes" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Learning Programmes</h2>
+        <p>Age-appropriate activities tailored to every developmental stage.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Ages</button>
+        <button class="filter-btn" data-filter="infants">Infants (6–18m)</button>
+        <button class="filter-btn" data-filter="toddlers">Toddlers (18m–3y)</button>
+        <button class="filter-btn" data-filter="preschool">Preschool (3–5y)</button>
+      </div>
+
+      <div class="grid-3" id="programmeGrid">
+        <div class="card programme-card" data-category="infants">
+          <span class="tag">6 – 18 Months</span>
+          <h3>Infant Nursery</h3>
+          <p>
+            Gentle sensory play, tummy time, lullabies, and individualized sleep
+            and feeding schedules in a calm, cozy space.
+          </p>
+        </div>
+
+        <div class="card programme-card" data-category="toddlers">
+          <span class="tag">18 Months – 3 Years</span>
+          <h3>Toddler Explorers</h3>
+          <p>
+            Hands-on discovery, early language games, music, movement, and
+            guided social play to encourage independence.
+          </p>
+        </div>
+
+        <div class="card programme-card" data-category="preschool">
+          <span class="tag">3 – 5 Years</span>
+          <h3>Preschool Readiness</h3>
+          <p>
+            Early literacy, numeracy, creative arts, and collaborative science
+            projects preparing children smoothly for primary school.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section id="facilities" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Safe And Inspiring Facilities</h2>
+        <p>Thoughtfully built spaces for active exploration and peace of mind.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card facility-card">
+          <div class="icon">⛱️</div>
+          <h3>Shaded Outdoor Garden</h3>
+          <p>Soft-surface playground, sandpit, and mini sensory nature trail.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon">📖</div>
+          <h3>Cozy Reading Corner</h3>
+          <p>Age-graded picture books and quiet storytelling nooks.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon">🍛</div>
+          <h3>Nutritious Kitchen</h3>
+          <p>Freshly prepared, allergy-aware meals and healthy snacks daily.</p>
+        </div>
+        <div class="card facility-card">
+          <div class="icon">🔒</div>
+          <h3>Secure Entry CCTV</h3>
+          <p>Keypad-controlled access, child-safe fixtures, and first-aid readiness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Staff Section -->
+  <section id="staff" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Meet Our Dedicated Educators</h2>
+        <p>Certified, warm, and passionate early childhood professionals.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card staff-card">
+          <div class="avatar">EA</div>
+          <h3>Mrs. Esther Bassey</h3>
+          <span class="role">Centre Director And Lead Educator</span>
+          <p>10+ years in Early Childhood Education and pediatric first-aid certified.</p>
+        </div>
+
+        <div class="card staff-card">
+          <div class="avatar">DO</div>
+          <h3>Mr. Daniel Okafor</h3>
+          <span class="role">Preschool Coordinator</span>
+          <p>Specializes in phonics, creative STEM play, and school readiness.</p>
+        </div>
+
+        <div class="card staff-card">
+          <div class="avatar">GA</div>
+          <h3>Miss Grace Akpan</h3>
+          <span class="role">Infant &amp; Toddler Specialist</span>
+          <p>Focused on sensory development, gentle routines, and early speech.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parent Information & FAQ -->
+  <section id="parents" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Parent Information &amp; FAQs</h2>
+        <p>Everything you need to know before enrolling your child.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            What should my child bring each day?
+            <span>?</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Please pack a labeled water bottle, two changes of weather-appropriate
+              clothes, comfort items for nap time, and diapers/wipes if applicable.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How do you keep parents updated during the day?
+            <span>?</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Parents receive daily digital updates covering meals, nap times,
+              activities, and milestone photos, plus direct phone access anytime.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What are your health and safety policies?
+            <span>?</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              All staff are trained in pediatric CPR and first aid. Toys and rooms
+              are sanitized daily, and we follow strict wellness and pick-up verification rules.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Tour Booking -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div>
+        <h2>Book a Centre Tour</h2>
+        <p>
+          Come see our classrooms, meet our teachers, and ask any questions in person.
+        </p>
+        <ul class="contact-details">
+          <li><strong>Address:</strong> 14 Marian Road, Calabar</li>
+          <li><strong>Phone:</strong> +234 800 123 4567</li>
+          <li><strong>Email:</strong> hello@littlesproutscare.com</li>
+        </ul>
+      </div>
+
+      <form class="card contact-form" id="tourForm">
+        <h3>Request a Visit</h3>
+        <label for="parentName">Parent / Guardian Name</label>
+        <input type="text" id="parentName" placeholder="e.g. Mrs. Chioma Eze" required />
+
+        <label for="parentPhone">Phone or Email</label>
+        <input type="text" id="parentPhone" placeholder="e.g. 08012345678" required />
+
+        <label for="childAge">Child's Age Group</label>
+        <select id="childAge" required>
+          <option value="">Select age group...</option>
+          <option value="Infant (6–18 Months)">Infant (6–18 Months)</option>
+          <option value="Toddler (18 Months–3 Years)">Toddler (18 Months–3 Years)</option>
+          <option value="Preschool (3–5 Years)">Preschool (3–5 Years)</option>
+        </select>
+
+        <label for="visitDate">Preferred Tour Date</label>
+        <input type="date" id="visitDate" required />
+
+        <button type="submit" class="btn btn-primary btn-full">Confirm Tour Request</button>
+        <p class="form-feedback" id="formFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Little Sprouts Childcare Centre. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
